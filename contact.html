@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plan a Trip | Wanderworld</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">🌍 Wander<span>world</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="contact.html" class="active">Plan a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Plan Your Dream Trip</h1>
+      <p>Tell us where you want to go and we'll help you plan it.</p>
+    </section>
+
+    <section class="section contact-layout">
+      <aside class="contact-info">
+        <h2>Get in Touch</h2>
+        <p>Fill in the form and our team will reply within 2 working days.</p>
+        <address>
+          <p>📍 Kumasi, Ghana</p>
+          <p>📧 hello@wanderworld.example</p>
+        </address>
+      </aside>
+
+      <form id="tripForm" class="trip-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name">
+          <small class="error" id="nameError"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email">
+          <small class="error" id="emailError"></small>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="destination">Destination</label>
+            <select id="destination" name="destination">
+              <option value="">-- Choose a destination --</option>
+              <option>Eiffel Tower, France</option>
+              <option>Colosseum, Italy</option>
+              <option>Santorini, Greece</option>
+              <option>Taj Mahal, India</option>
+              <option>Great Wall, China</option>
+              <option>Tokyo, Japan</option>
+              <option>Pyramids of Giza, Egypt</option>
+              <option>Cape Coast Castle, Ghana</option>
+              <option>Victoria Falls, Zambia/Zimbabwe</option>
+              <option>Machu Picchu, Peru</option>
+              <option>New York City, USA</option>
+              <option>Sydney Opera House, Australia</option>
+            </select>
+            <small class="error" id="destinationError"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Travel date</label>
+            <input type="date" id="date" name="date">
+            <small class="error" id="dateError"></small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Anything else? (optional)</label>
+          <textarea id="message" name="message" rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Send Request</button>
+        <p class="success" id="formSuccess" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

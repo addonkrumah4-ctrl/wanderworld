@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Destinations | Wanderworld</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="index.html" class="logo">🌍 Wander<span>world</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html" class="active">Destinations</a></li>
+        <li><a href="contact.html">Plan a Trip</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <h1>Popular Places Around the World</h1>
+      <p>Search or filter by continent, then click a destination to learn more.</p>
+    </section>
+
+    <section class="section">
+      <!-- Search and filter controls -->
+      <div class="controls">
+        <label for="searchInput" class="visually-hidden">Search destinations</label>
+        <input type="search" id="searchInput" placeholder="Search e.g. Paris, pyramids...">
+
+        <div class="filters" role="group" aria-label="Filter by continent">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="europe">Europe</button>
+          <button class="filter-btn" data-filter="asia">Asia</button>
+          <button class="filter-btn" data-filter="africa">Africa</button>
+          <button class="filter-btn" data-filter="americas">Americas</button>
+          <button class="filter-btn" data-filter="oceania">Oceania</button>
+        </div>
+      </div>
+
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+
+      <div class="card-grid" id="destinationGrid">
+
+        <!-- EUROPE -->
+        <article class="card destination" data-continent="europe" data-name="Eiffel Tower Paris France"
+          data-info="Completed in 1889 for the World's Fair, the tower is about 330 m tall. Best time to visit: April–June or September–October.">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80" alt="The Eiffel Tower in Paris at sunset" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Europe</span>
+            <h2>Eiffel Tower, France</h2>
+            <p>The most famous landmark in Paris, with views across the whole city.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="europe" data-name="Colosseum Rome Italy"
+          data-info="This ancient amphitheatre could hold around 50,000 spectators for gladiator games. Best time to visit: April–May or September–October.">
+          <img src="https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80" alt="The ancient stone Colosseum in Rome under a blue sky" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Europe</span>
+            <h2>Colosseum, Italy</h2>
+            <p>The great amphitheatre of ancient Rome, nearly 2,000 years old.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="europe" data-name="Santorini Greece"
+          data-info="Famous for white-washed houses, blue domes and sunsets over the Aegean Sea. Best time to visit: May–October.">
+          <img src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80" alt="White houses and blue domed churches on the cliffs of Santorini, Greece" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Europe</span>
+            <h2>Santorini, Greece</h2>
+            <p>A volcanic island known for its clifftop villages and sunsets.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <!-- ASIA -->
+        <article class="card destination" data-continent="asia" data-name="Taj Mahal Agra India"
+          data-info="Built in the 1600s by Emperor Shah Jahan in memory of his wife Mumtaz Mahal. Best time to visit: October–March, at sunrise.">
+          <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80" alt="The white marble Taj Mahal reflected in a pool" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Asia</span>
+            <h2>Taj Mahal, India</h2>
+            <p>A stunning white marble mausoleum and UNESCO World Heritage Site.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="asia" data-name="Great Wall of China"
+          data-info="The wall stretches thousands of kilometres across northern China. The Mutianyu section near Beijing is popular with visitors. Best time to visit: April–May or September–October.">
+          <img src="https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=800&q=80" alt="The Great Wall of China winding over green mountains" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Asia</span>
+            <h2>Great Wall, China</h2>
+            <p>An ancient wall winding over mountains for thousands of kilometres.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="asia" data-name="Tokyo Japan"
+          data-info="Japan's capital mixes neon skyscrapers with ancient temples like Senso-ji. Best time to visit: March–April for cherry blossoms.">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80" alt="The Tokyo city skyline lit up at night" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Asia</span>
+            <h2>Tokyo, Japan</h2>
+            <p>A buzzing modern city with deep traditions, great food and temples.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <!-- AFRICA -->
+        <article class="card destination" data-continent="africa" data-name="Pyramids of Giza Egypt"
+          data-info="The Great Pyramid is the only one of the Seven Wonders of the Ancient World still standing. Best time to visit: October–April.">
+          <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?w=800&q=80" alt="The Pyramids of Giza rising from the desert in Egypt" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Africa</span>
+            <h2>Pyramids of Giza, Egypt</h2>
+            <p>Over 4,500 years old, these pyramids are wonders of the ancient world.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="africa" data-name="Cape Coast Castle Ghana"
+          data-info="A UNESCO World Heritage Site on Ghana's coast and an important memorial to the history of the transatlantic slave trade. Best time to visit: November–March (dry season).">
+          <img src="https://images.unsplash.com/photo-1589553416260-f586c8f1514f?w=800&q=80" alt="A white coastal castle beside the ocean in Cape Coast, Ghana" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Africa</span>
+            <h2>Cape Coast Castle, Ghana</h2>
+            <p>A powerful historic site on the Gold Coast, close to Kakum National Park.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="africa" data-name="Victoria Falls Zambia Zimbabwe"
+          data-info="Known locally as Mosi-oa-Tunya, 'the smoke that thunders', it sits on the border of Zambia and Zimbabwe. Best time to visit: February–May for full flow.">
+          <img src="https://images.unsplash.com/photo-1568625502763-2a5ec6a94c47?w=800&q=80" alt="Water pouring over the wide cliffs of Victoria Falls with mist rising" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Africa</span>
+            <h2>Victoria Falls, Zambia/Zimbabwe</h2>
+            <p>One of the largest waterfalls in the world, with mist you can see from afar.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <!-- AMERICAS -->
+        <article class="card destination" data-continent="americas" data-name="Machu Picchu Peru"
+          data-info="This Inca citadel sits about 2,430 m above sea level in the Andes. Visitors often hike the Inca Trail to reach it. Best time to visit: May–September.">
+          <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=800&q=80" alt="The Inca ruins of Machu Picchu among green mountains" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Americas</span>
+            <h2>Machu Picchu, Peru</h2>
+            <p>The lost city of the Incas, high in the Andes mountains.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <article class="card destination" data-continent="americas" data-name="New York City USA Statue of Liberty"
+          data-info="Home to Times Square, Central Park and the Statue of Liberty. Best time to visit: April–June or September–November.">
+          <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80" alt="The Manhattan skyline of New York City" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Americas</span>
+            <h2>New York City, USA</h2>
+            <p>The city that never sleeps: skyscrapers, Broadway and Central Park.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+        <!-- OCEANIA -->
+        <article class="card destination" data-continent="oceania" data-name="Sydney Opera House Australia"
+          data-info="Its sail-shaped roof makes it one of the most recognisable buildings in the world. Best time to visit: September–November or March–May.">
+          <img src="https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&q=80" alt="The Sydney Opera House beside the harbour in Australia" loading="lazy">
+          <div class="card-body">
+            <span class="tag">Oceania</span>
+            <h2>Sydney Opera House, Australia</h2>
+            <p>A world-famous performing arts centre on Sydney Harbour.</p>
+            <button class="btn btn-small more-btn">Learn more</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Pop-up box (JavaScript fills it in, Step 7) -->
+    <dialog id="infoModal" class="modal" aria-labelledby="modalTitle">
+      <img id="modalImg" src="" alt="">
+      <div class="modal-body">
+        <h2 id="modalTitle"></h2>
+        <p id="modalText"></p>
+        <div class="modal-actions">
+          <a href="contact.html" class="btn btn-primary" id="modalPlan">Plan a trip here</a>
+          <button class="btn btn-outline-dark" id="modalClose">Close</button>
+        </div>
+      </div>
+    </dialog>
+  </main>
+</body>
+</html>
